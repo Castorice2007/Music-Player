@@ -1,0 +1,191 @@
+body {
+  background-color: hsl(240, 100%, 10%);
+  color: white;
+}
+#musicDisplay {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+#heading {
+  text-align: center;
+}
+#normalDisplay,
+#lyricsDisplay {
+  width: 100%;
+  height: 50%;
+}
+#cd #cdThumbs {
+  display: flex;
+  justify-content: center;
+  border-radius: 50%;
+}
+#cd #cdThumbs img {
+  border-radius: 50%;
+  padding: 20px 0px;
+}
+.controls {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px 0px;
+}
+#seeking {
+  display: flex;
+  justify-content: center;
+  padding: 10px 10px;
+}
+#seeking input {
+  width: 100%;
+}
+#lyricsDisplay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+}
+#normalDisplay {
+  position: relative;
+  height: 100%;
+  margin-top: 20px;
+}
+#playListDisplay {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 15px;
+  max-height: 1050px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+.songs {
+  display: flex;
+  justify-content: left;
+  background-color: hsl(0, 0%, 40%);
+  width: 95%;
+  border-radius: 20px;
+  margin: 20px;
+  margin-bottom: 0px;
+  height: 10%;
+}
+.songs .songImage {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  height: 50%;
+  margin-top: 7px;
+  margin-left: 5px;
+}
+.songs .songImage img {
+  border-radius: 10px;
+}
+
+.songs .songInfo {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+  margin-right: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.display {
+  display: block;
+}
+.undisplay {
+  display: none;
+}
+.btn {
+  background-color: hsl(160, 100%, 40%);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  padding: 15px;
+  width: 40;
+  height: 40;
+}
+.btn:hover {
+  background-color: hsl(160, 100%, 30%);
+  transition: all 0.2s ease;
+}
+.btn:active {
+  background-color: hsl(160, 100%, 50%);
+  transition: all 0.2s ease;
+}
+.songActive {
+  border: hsl(180, 100%, 60%) solid 2px;
+  background-color: hsl(0, 0%, 60%);
+}
+.active {
+  background-color: hsl(180, 100%, 45%);
+  transition: all 0.2s ease;
+}
+.active:hover {
+  background-color: hsl(180, 100%, 35%);
+  transition: all 0.2s ease;
+}
+.controls {
+  z-index: 10;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+#musicDisplay {
+  height: 100vh;
+}
+#container {
+  display: flex;
+  overflow: hidden;
+}
+#songLyrics {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow-y: auto;
+  scrollbar-width: none;
+  margin-bottom: 40px;
+}
+.lyricsUnactive {
+  opacity: 0.5;
+}
+.lyricsActive {
+  color: hsl(160, 100%, 60%);
+  opacity: 1;
+}
+.redoBtn {
+  order: 1;
+}
+.prevBtn {
+  order: 2;
+}
+.toggleBtn {
+  order: 3;
+}
+.nextBtn {
+  order: 4;
+}
+.shuffleBtn {
+  order: 5;
+}
+@media (max-width: 428px) {
+  #heading {
+    margin-top: 200px;
+  }
+  #playListDisplay {
+    max-height: 900px;
+  }
+  .redoBtn {
+    order: 6;
+  }
+  .shuffleBtn {
+    order: 7;
+  }
+  #lyricTitle {
+    margin-top: 40px;
+  }
+}
